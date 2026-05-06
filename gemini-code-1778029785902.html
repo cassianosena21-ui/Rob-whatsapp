@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Padaria Delícia</title>
+    <style>
+        :root {
+            --primary: #d35400;
+            --secondary: #f39c12;
+            --bg: #fff9f1;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background-color: var(--bg); margin: 0; padding: 0; color: #333; }
+        header { background: var(--primary); color: white; padding: 20px; text-align: center; border-radius: 0 0 20px 20px; }
+        .container { padding: 15px; }
+        .category { font-weight: bold; color: var(--primary); margin-top: 20px; border-bottom: 2px solid var(--secondary); display: inline-block; }
+        .item { background: white; padding: 15px; margin: 10px 0; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .item-info b { display: block; font-size: 1.1em; }
+        .price { color: #27ae60; font-weight: bold; }
+        .btn-order { background: #25d366; color: white; text-decoration: none; padding: 12px; border-radius: 30px; display: block; text-align: center; margin-top: 30px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🥖 Padaria Delícia</h1>
+    <p>Produtos fresquinhos saindo agora!</p>
+</header>
+
+<div class="container">
+    <span class="category">Pães e Salgados</span>
+    
+    <div class="item">
+        <div class="item-info">
+            <b>Pão Francês (Unidade)</b>
+            <span>Tradicional e crocante</span>
+        </div>
+        <span class="price">R$ 0,60</span>
+    </div>
+
+    <div class="item">
+        <div class="item-info">
+            <b>Pão de Queijo Mineiro</b>
+            <span>Dose dupla de queijo</span>
+        </div>
+        <span class="price">R$ 2,50</span>
+    </div>
+
+    <span class="category">Doces</span>
+
+    <div class="item">
+        <div class="item-info">
+            <b>Sonho de Creme</b>
+            <span>O clássico da casa</span>
+        </div>
+        <span class="price">R$ 5,00</span>
+    </div>
+
+    <!-- Link que volta para o WhatsApp com uma mensagem pronta -->
+    <a href="https://wa.me/5511999999999?text=Gostaria%20de%20fazer%20um%20pedido" class="btn-order">
+        FAZER PEDIDO VIA WHATSAPP
+    </a>
+</div>
+
+</body>
+</html>
